@@ -1,10 +1,10 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built: ... A python script that displays the security alert recived along with their severity for a textile company.
 
-What it printed: ...
+What it printed: ... the total number of alerts recived and their severity ranging from low to high
 
-What I learned: ...
+What I learned: ... what is a SOC and what they do...
 
 ![output](output_day1.png)
 
