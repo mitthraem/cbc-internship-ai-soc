@@ -1,10 +1,12 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built: ... A python script that calculates the score with severity, importance of the host and adds blocklist match if the IP address is in the blocklist
 
-What it printed: ...
+What it printed: ... the top 5 alerts to look at with their scores (all had same score 17) and they all came from the same IP address
 
-What I learned: ...
+What I learned: ... Triage helps filter out low-score noise so we can focus on the highest-risk alerts first
+
+FALSE POSITIVE ALERT - I'd close the low Scanner seen alert as a false positive because random scanners hit web-01 all the time and it didn't lead to anything suspicious after that
 
 ![output](output_day2.png)
 
