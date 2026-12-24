@@ -1,10 +1,10 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built: ... a python script that displays the brute force attacks that happned between 17:00 to 17:20
 
-What it printed: ...
+What it printed: ... two brute force attacks by  IP address 203.0.113.186 18 failed sign ins from 17:00 to 17:10 and 22 failed sign ins from 17:10 to 17:20 this does not indicate normal fails like mistyping since no human would 18 or 22 diffrent passwords in 10 mins this clearly indicates a automated password guesser.
 
-What I learned: ...
+What I learned: ... I learned how to catch brute force attacks by checking for lots of failed sign-ins in a short time window, and how to separate them from normal typos (3 normal fails vs. 40 from 203.0.113.186)
 
 ![output](output_day3.png)
 
