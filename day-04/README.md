@@ -1,10 +1,10 @@
 # Day 4: Success after failure
 
-What I built: ...
+What I built: ... A Python script (day-04/success_after_fail.py) that checks for accounts that got logged into right after a bunch of failed password tries
 
-What it printed: ...
+What it printed: ... user chitra from 203.0.113.186. At 17:14:30, chitra signed in on web-01 from 203.0.113.186 after 40 failed attempts
 
-What I learned: ...
+What I learned: ... How to spot an account takeover when a successful login happens right after a brute force attack. Also learned that before resetting the password, ending sessions, or blocking the IP, we should wait for a human analyst to give the green light
 
 ![output](output_day4.png)
 
