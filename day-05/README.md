@@ -1,10 +1,10 @@
 # Day 5: Web attacks
 
-What I built: ...
+What I built: ...Python script (day-05/web_attacks.py) that scans the web log for SQL injection, XSS, and path traversal patterns using regex
 
-What it printed: ...
+What it printed: ...Hits per type: none. Summary: 0 attack requests (0 types)
 
-What I learned: ...
+What I learned: ...How to use regex patterns in Python to search web logs for common web attacks like SQL injection, XSS, and path traversal. For Sri Textiles (set 4), there were no web attack requests in the logs today
 
 ![output](output_day5.png)
 
