@@ -1,10 +1,10 @@
 # Day 6: Threat intel
 
-What I built: ...
+What I built: ... A Python script (day-06/threat_intel.py) that checks all the IP addresses seen across today's logs against the company's blocklist
 
-What it printed: ...
+What it printed: ... Blocklist size: 13 | addresses seen today: 252. MATCH 203.0.113.186 seen in: auth, fw. Summary: 1 blocklist match(es): 203.0.113.186 in auth, fw
 
-What I learned: ...
+What I learned: ... How threat intel blocklists help us spot known bad IPs across different logs—today, 203.0.113.186 showed up in both the auth and firewall logs. Also learned that just because an IP isn't on a blocklist doesn't mean it's safe, since a brand-new attacker won't be listed yet
 
 ![output](output_day6.png)
 
