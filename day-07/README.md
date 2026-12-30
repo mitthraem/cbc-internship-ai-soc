@@ -1,10 +1,10 @@
 # Day 7: One timeline
 
-What I built: ...
+What I built: ... A Python script (day-07/timeline.py) that pulls together all the events linked to the attacker's IP (203.0.113.186) into one chronological timeline
 
-What it printed: ...
+What it printed: ... Summary: 47 events in the timeline from 17:07:00 to 17:21:10. The first lines show repeated failed sshd logins for user chitra on web-01 from 203.0.113.186 starting at 17:07:00, followed by 35 more events
 
-What I learned: ...
+What I learned: ... Putting events in a single timeline makes it way easier to see the full story of an attack—from the brute-force tries starting at 17:07:00 all the way through the rest of the activity until 17:21:10
 
 ![output](output_day7.png)
 
